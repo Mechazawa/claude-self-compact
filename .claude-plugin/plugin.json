@@ -1,0 +1,11 @@
+{
+  "name": "self-compact",
+  "version": "0.1.0",
+  "description": "Gives the main agent a self_compact tool: it compacts the conversation once the turn ends, then hands control back to the agent.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "Mechazawa"
+  },
+  "license": "Unlicense",
+  "repository": "https://github.com/Mechazawa/claude-self-compact"
+}
